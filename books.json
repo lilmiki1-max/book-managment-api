@@ -1,0 +1,5 @@
+[
+  { "id": 1, "title": "Oromay", "author": "Be'alu Girma", "genre": "Fiction" },
+  { "id": 2, "title": "Fikir Eske Mekabir", "author": "Haddis Alemayehu", "genre": "Classic" },
+  { "id": 3, "title": "Clean Code", "author": "Robert C. Martin", "genre": "Programming" }
+]
